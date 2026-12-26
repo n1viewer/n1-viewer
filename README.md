@@ -61,13 +61,19 @@ Gallery, star ratings, color labels, pick/reject, filtering, sorting, metadata e
 
 **Advanced Color Mode:** Extended ICC / Wide Gamut / HDR processing — Adobe RGB, Display P3 / DCI-P3, ProPhoto RGB, Rec.2020, Rec.2100 PQ / HLG, HDR10 / PQ, linear scRGB and custom embedded ICC profiles.
 
+**HDR photo formats:** Supported camera HIF (PQ/HLG), Google Ultra HDR JPEG and compatible Apple HDR HEIC with legacy or ISO 21496-1 gain maps.
+
 **Precision:** 8 / 10 / 12 / 16-bit source handling (where supported), HALF / FLOAT HDR sources, FP16 / scRGB presentation and selective FP32 processing for precision-sensitive Advanced transforms.
 
 ## 📥 Download
 
 **[Get N1 Viewer on Microsoft Store — 15-Day Trial](https://apps.microsoft.com/detail/9ntlxfcnw1cn)**
 
-Windows 10 / 11. Distributed through Microsoft Store.
+Windows 10 / 11. Available from the Microsoft Store and as a separate website edition.
+
+**[Download the website edition — 10.8.68s](https://n1viewer.com/download/)** — 15-day offline trial from first launch; a purchased website key activates one Windows PC for $29.99 (one-time, no subscription). The website installer is unsigned; review the publisher and checksum guidance on the official download page. Website keys and Microsoft Store purchases are separate. Store versions may differ.
+
+**[Watch the Getting Started overview](https://www.youtube.com/watch?v=IK9pnG-VWyE)** — browsing, culling, comparison and local AI features.
 
 ## 🐛 Bug Reports & Feature Requests
 
