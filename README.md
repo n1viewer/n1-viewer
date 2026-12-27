@@ -79,6 +79,8 @@ Windows 10 / 11. Available from the Microsoft Store and as a separate website ed
 
 Use **[GitHub Issues](https://github.com/n1viewer/n1-viewer/issues)** to report bugs, compatibility problems, performance issues or suggest improvements. Include your N1 version, Windows version, hardware and reproduction steps.
 
+Support and partnership inquiries: [support@n1viewer.com](mailto:support@n1viewer.com).
+
 Version announcements and fixes: **[GitHub Releases](https://github.com/n1viewer/n1-viewer/releases)**.
 
 ## 🎁 Become a Tester — Get a Full-Version License
