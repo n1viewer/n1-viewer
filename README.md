@@ -71,7 +71,7 @@ Gallery, star ratings, color labels, pick/reject, filtering, sorting, metadata e
 
 Windows 10 / 11. Available from the Microsoft Store and as a separate website edition.
 
-**[Download the website edition — 10.8.68s](https://n1viewer.com/download/)** — 15-day offline trial from first launch; a purchased website key activates one Windows PC for $29.99 (one-time, no subscription). The website installer is unsigned; review the publisher and checksum guidance on the official download page. Website keys and Microsoft Store purchases are separate. Store versions may differ.
+**[Download the website edition — 10.8.72s](https://n1viewer.com/download/)** — 15-day offline trial from first launch; a purchased website key activates one Windows PC for $29.99 (one-time, no subscription). The website installer is unsigned; review the publisher and checksum guidance on the official download page. Website keys and Microsoft Store purchases are separate. Store versions may differ.
 
 **[Watch the Getting Started overview](https://www.youtube.com/watch?v=IK9pnG-VWyE)** — browsing, culling, comparison and local AI features.
 
