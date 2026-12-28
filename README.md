@@ -1,6 +1,6 @@
 # N1 Viewer — Ultra-Fast Windows Photo Viewer with AI
 
-**Fast JPEG Viewing • AI Auto Tags • AI Visual Search • RAW • HDR/WCG • Photo Culling • OCR**
+**Fast JPEG Viewing • AI Auto Tags • AI Visual Search • RAW • HDR/WCG • Photo Culling • OCR • Voice Annotations**
 
 N1 Viewer is a high-performance photo viewer for Windows 10/11, combining ultra-fast image browsing, GPU acceleration, advanced color management, local AI tools and photo management.
 
@@ -45,13 +45,17 @@ Gallery, star ratings, color labels, pick/reject, filtering, sorting, metadata e
 
 **Smooth fullscreen transitions and smooth zooming.**
 
+**Voice annotations:** Optional local WAV voice notes (off by default); record up to 60 seconds and replay from Gallery and Filmstrip.
+
+**Touchpad navigation:** Horizontal two-finger touchpad navigation, separated from pinch-to-zoom on compatible touchpads.
+
 ![Gallery and Metadata](tags-4.jpg)
 
 ![Photo Comparison](compare.jpg)
 
 ## 📁 Image & RAW Formats
 
-**Supported image formats:** JPEG / JPG / JPE / JFIF, HEIC / HEIF / HIF, AVIF, JPEG XR / JXR / WDP, PNG, WebP, TIFF / TIF, BMP, GIF, PSD, OpenEXR, Radiance HDR, JPEG XL.
+**Supported image formats:** JPEG / JPG / JPE / JFIF, HEIC / HEIF / HIF, AVIF, JPEG XR / JXR / WDP, PNG, WebP, TIFF / TIF, BMP, PSD, OpenEXR, Radiance HDR, JPEG XL.
 
 **RAW formats:** CR2, CR3, DNG, NEF, NEF HE / HE Star, NRW, ARW, RAF, ORF, RW2, PEF, 3FR.
 
@@ -61,9 +65,11 @@ Gallery, star ratings, color labels, pick/reject, filtering, sorting, metadata e
 
 **Advanced Color Mode:** Extended ICC / Wide Gamut / HDR processing — Adobe RGB, Display P3 / DCI-P3, ProPhoto RGB, Rec.2020, Rec.2100 PQ / HLG, HDR10 / PQ, linear scRGB and custom embedded ICC profiles.
 
-**HDR photo formats:** Supported camera HIF (PQ/HLG), Google Ultra HDR JPEG and compatible Apple HDR HEIC with legacy or ISO 21496-1 gain maps.
+**HDR photo formats:** Supported camera HIF (PQ/HLG), Google Ultra HDR JPEG and compatible Apple HDR HEIC with legacy or ISO 21496-1 gain maps, plus compatible Apple ProRAW DNG with HDR gain maps.
 
 **Precision:** 8 / 10 / 12 / 16-bit source handling (where supported), HALF / FLOAT HDR sources, FP16 / scRGB presentation and selective FP32 processing for precision-sensitive Advanced transforms.
+
+**Color status:** Indicates the active image color space, Windows-reported display bit depth when known, and SDR/HDR.
 
 ## 📥 Download
 
@@ -71,7 +77,9 @@ Gallery, star ratings, color labels, pick/reject, filtering, sorting, metadata e
 
 Windows 10 / 11. Available from the Microsoft Store and as a separate website edition.
 
-**[Download the website edition — 10.8.72s](https://n1viewer.com/download/)** — 15-day offline trial from first launch; a purchased website key activates one Windows PC for $29.99 (one-time, no subscription). The website installer is unsigned; review the publisher and checksum guidance on the official download page. Website keys and Microsoft Store purchases are separate. Store versions may differ.
+**[Download the website edition — 10.8.76s](https://n1viewer.com/download/)** — 15-day offline trial from first launch; a purchased website key activates one Windows PC for $29.99 (one-time, no subscription). The website installer is unsigned; review the publisher and checksum guidance on the official download page. Website keys and Microsoft Store purchases are separate. Store versions may differ.
+
+**[Read the official User Guide](https://n1viewer.com/user-guide/)**
 
 **[Watch the Getting Started overview](https://www.youtube.com/watch?v=IK9pnG-VWyE)** — browsing, culling, comparison and local AI features.
 
